@@ -6,7 +6,7 @@
 
 - **[저절로 일기 받기](https://github.com/herosws1-sudo/app-downloads/raw/claude/project-thread-36h9km/life-diary.apk)**: 찍은 사진으로 하루 일기를 적어 주는 앱
 - **[그래도 받기](https://github.com/herosws1-sudo/app-downloads/raw/claude/project-thread-36h9km/reason-journal.apk)**: 하기 싫지만 해야 하는 일의 이유를 적는 앱
-- **[떠오름 받기](https://github.com/herosws1-sudo/app-downloads/raw/claude/project-thread-36h9km/keyword-image.apk)**: 오늘 떠오른 키워드를 AI 그림으로 만들어 주는 앱 (인터넷 필요, 하루에 만들 수 있는 그림 수를 모든 사용자가 나눠 씁니다)
+- **[떠오름 받기](https://github.com/herosws1-sudo/app-downloads/raw/claude/project-thread-36h9km/keyword-image.apk)**: 오늘 떠오른 키워드를 AI 그림으로 만들어 주는 앱 (인터넷 필요, 그림은 휴대폰 한 대당 하루 5장까지이며 전체 사용량이 많은 날은 더 일찍 끝날 수 있습니다)
 
 ## 설치 방법
 
