@@ -1,4 +1,4 @@
-# 명언검증 시험판 다운로드
+# 명언검증 다운로드
 
 누가 했다는 명언을 올리면 사람들이 출처를 찾아 진짜인지 판정해 주는 익명 커뮤니티 앱입니다.
 
@@ -12,8 +12,10 @@
 
 ## 알아 두세요
 
-- Google Play에 올리기 전의 시험용 파일이라 설치할 때 경고가 나올 수 있습니다. 아이폰에는 설치할 수 없습니다.
+- 장터를 거치지 않고 받는 파일이라 설치할 때 경고가 나올 수 있습니다. 아이폰에는 설치할 수 없습니다.
 - 인터넷에 연결되어 있어야 합니다. 올린 글은 이 앱을 쓰는 모든 사람이 볼 수 있습니다.
 - 앱을 지우면 내가 쓴 글을 더는 지울 수 없습니다. 먼저 앱의 안내 > 내 활동 모두 지우기를 눌러 주세요.
+- 2027년 1월 2일 오후 6시(한국 시간) 이전에 받은 시험판은 다른 앱으로 설치됩니다. 예전 것은 내 활동을 지운 뒤 삭제해 주세요.
+- [이용약관](https://quote-check-api.app-factory-d7463d.workers.dev/terms) · [개인정보 처리방침](https://quote-check-api.app-factory-d7463d.workers.dev/privacy) · [문의와 삭제 요청](https://quote-check-api.app-factory-d7463d.workers.dev/contact)
 
 [다른 앱 받기](https://github.com/herosws1-sudo/app-downloads/tree/claude/project-thread-36h9km)
